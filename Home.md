@@ -4,7 +4,7 @@ This module provides the opportunity for website users to select a range of walk
 
 By default the options selected will choose the widest selection of walks; consequently the display provided to the user will be minimal. See below for the default view (if only one group is configured then the group list will not be displayed):
 
-![](Images/Simple View.png)
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/SimpleView.png)
 
 On selecting the 'Click Here' button then a file is created and downloaded to the client.
 
@@ -12,7 +12,7 @@ Most machines will provide the option to import the Calendar entries into the lo
 
 The user has the ability to filter the walks selected by clicking on the 'More Options' link. In selecting this the following is displayed. 
 
-![](Images/Full View.png)
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/FullView.png)
 
 As can be seen a date range can be provided. On placing the cursor within the date field the user will be provided with a calendar from which a date can more easily be selected. In the event that a date is typed it must be provided in the format dd/mm/yyyy. 
 
