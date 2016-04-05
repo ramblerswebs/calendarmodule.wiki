@@ -23,3 +23,5 @@ https://github.com/ramblerswebs/updates/blob/master/updates/downloads/mod_ra_cal
 * Select Install
 
 NOTE: As part of the installation process the module will connect to the internet and download the current set of Ramblers Groups enabling further configuration. This process may take a couple of minutes so please be patient. 
+
+Trial Change
