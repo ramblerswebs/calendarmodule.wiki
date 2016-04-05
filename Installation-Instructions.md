@@ -23,3 +23,5 @@ https://raw.githubusercontent.com/ramblerswebs/updates/master/updates/downloads/
 * Select Install
 
 NOTE: As part of the installation process the module will connect to the internet and download the current set of Ramblers Groups enabling further configuration. This process may take a couple of minutes so please be patient. 
+
+Updates will be made available through the standard Joomla Extensions Update service. Please install these at the earliest opportunity. 
