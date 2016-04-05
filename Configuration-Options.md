@@ -1,1 +1,3 @@
-This page will show the configuration options available
+
+
+![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/InstallviaURL.png)
