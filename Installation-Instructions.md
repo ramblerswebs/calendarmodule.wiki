@@ -18,7 +18,7 @@ This module can be installed using an internet URL using the following instructi
 
 * Enter the following URL
 
-https://github.com/ramblerswebs/updates/blob/master/updates/downloads/mod_ra_calendar_download-v0.2.0.zip
+https://raw.githubusercontent.com/ramblerswebs/updates/master/updates/downloads/mod_ra_calendar_download-v0.2.0.zip
 
 * Select Install
 
