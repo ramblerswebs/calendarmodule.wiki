@@ -12,6 +12,7 @@ This module can be installed using an internet URL using the following instructi
 
 * Login to your Joomla Website
 * From the Menu choose Extensions > Manage > Install
+* Select the Install from URL option
 * Below is an image of the screen 
 
 ![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/InstallviaURL.png)
