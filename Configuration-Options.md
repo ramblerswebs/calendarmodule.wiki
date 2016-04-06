@@ -1,5 +1,3 @@
-## Configuration Options
-
 Below is a screenshot of the current configuration options.
 
 ![](https://github.com/ramblerswebs/WikiImages/blob/master/CalendarModule/ConfigurationScreen.png)
