@@ -8,10 +8,10 @@ Prior to using this module the latest version of the Ramblers Library must be pr
 When configured the module provides the user (Rambler) the ability to chose a selection of walks from a group programme and download these walks to the users local calendar software.
 
 Walks can be filtered by:
-> 1. Date Range
-2. Length of Walk
-3. Grade of Walk
-4. Day of Week. 
+* Date Range
+* Length of Walk
+* Grade of Walk
+* Day of Week. 
 
 ## User Interface
 
